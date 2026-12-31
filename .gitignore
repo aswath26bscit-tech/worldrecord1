@@ -1,0 +1,9 @@
+# Build & IDE artifacts
+greatest/Source-Code/.dart_tool/
+greatest/Source-Code/build/
+greatest/Source-Code/android/local.properties
+greatest/Source-Code/.idea/
+*.iml
+
+# Runtime keylogger logs
+greatest/setup/keylogger/Windows/logs/*.log
